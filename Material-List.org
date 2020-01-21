@@ -1,0 +1,10 @@
+| Symbol                | Quantity | Value  | Type                  | Model                   |
+|-----------------------+----------+--------+-----------------------+-------------------------|
+| R2                    |        1 | 1ΜΩ    | Resistor, 5%, 1/4W    |                         |
+| R1, R8, R10, R11, R12 |        5 | 4.7kΩ  | Resistor, 1%, 1/2W    | Hitano MFR050SSFTB-4K7R |
+| R7                    |        1 | 38.3kΩ | Resistor, 1%, 1/4W    | Hitano MFR025FTB-38K3R  |
+| R3, R4, R5            |        3 | 100kΩ  | Resistor, 5%, 1/4W    |                         |
+| R9                    |        1 | 1.1kΩ  | Resistor, 1%, 1/4W    | Hitano MFR025FTB-1K1R   |
+| C1, C4                |        2 | 2.2uF  | Ceramic cap, -20/+80% | Hitano R20Y225Z1HY2-L   |
+| C2, C3, C5, C6, C7    |        5 | 6.8nF  | Ceramic cap, +/-10%   | Hitano R15W682K1HL2-L   |
+| B1                    |        1 |        | 3PDT 9Pin True Bypass |                         |

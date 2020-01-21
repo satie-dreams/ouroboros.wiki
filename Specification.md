@@ -1,5 +1,5 @@
 * Based on PSoC 6 (CY8CPROTO-062-4343W)
-    * 50MHz ARM Cortex M4
+    * 150MHz ARM Cortex M4
     * 64MB Flash memory
     * Micro-SD card slot
 
